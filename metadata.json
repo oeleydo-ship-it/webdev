@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Studio",
+  "description": "Independent web development studio building fast Next.js applications, design systems, and headless commerce platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
